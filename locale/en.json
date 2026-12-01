@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mini program page map",
+    "description": "Reads app.json and page sources, pairs local screenshots, and draws a clickable page-flow map with missing pages and dead links marked."
+  }
+}

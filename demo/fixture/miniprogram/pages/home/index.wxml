@@ -1,0 +1,4 @@
+<view class="page">
+  <navigator url="/pages/list/index?from=wxml">房源列表</navigator>
+  <navigator open-type="switchTab" url="/pages/mine/index">我的</navigator>
+</view>

@@ -1,0 +1,2 @@
+<view class="page">房源详情</view>
+<button bindtap="goOrder">预订</button>

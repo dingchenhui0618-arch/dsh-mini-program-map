@@ -1,0 +1,65 @@
+{
+  "name": "dsh-mini-program-map",
+  "version": "0.1.0",
+  "description": "WeChat mini program page-flow map for DeepSeek Harness: reads app.json and page sources, pairs local screenshots, and flags missing pages and dead links in a clickable graph.",
+  "engines": { "dsh": ">=0.2.1-rc.2 <0.3.0" },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "node scripts/build.mjs",
+    "demo": "node scripts/demo.mjs",
+    "screenshot": "node scripts/screenshot.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ],
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "wechat",
+    "mini-program",
+    "app.json",
+    "page-graph",
+    "dead-links"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dingchenhui0618-arch/dsh-mini-program-map.git"
+  },
+  "homepage": "https://github.com/dingchenhui0618-arch/dsh-mini-program-map#readme",
+  "bugs": {
+    "url": "https://github.com/dingchenhui0618-arch/dsh-mini-program-map/issues"
+  },
+  "license": "MIT"
+}

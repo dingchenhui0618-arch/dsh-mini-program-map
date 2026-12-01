@@ -1,0 +1,27 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/list/index",
+    "pages/detail/index",
+    "pages/order/index",
+    "pages/mine/index",
+    "pages/search/index",
+    "pages/promo/index",
+    "pages/draft/index"
+  ],
+  "subPackages": [
+    {
+      "root": "packageA",
+      "pages": ["pages/coupon/index", "pages/about/index"]
+    }
+  ],
+  "tabBar": {
+    "list": [
+      { "pagePath": "pages/home/index", "text": "首页" },
+      { "pagePath": "pages/mine/index", "text": "我的" }
+    ]
+  },
+  "window": {
+    "navigationBarTitleText": "山野民宿"
+  }
+}

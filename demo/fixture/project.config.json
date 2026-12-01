@@ -1,0 +1,8 @@
+{
+  // 小程序源码目录（DevTools 的 project.config.json 允许注释）
+  "miniprogramRoot": "miniprogram/",
+  "projectname": "mountain-stay-demo",
+  "setting": {
+    "es6": true,
+  },
+}

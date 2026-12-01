@@ -1,0 +1,17 @@
+node_modules/
+*.log
+
+# 本机凭据一律不入库
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 截图/调试临时产物（docs/ 下的正式截图仍然入库）
+_verify/
+.tmp/
+docs/preview.html
+docs/.chrome-*/
